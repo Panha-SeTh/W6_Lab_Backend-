@@ -1,0 +1,4 @@
+
+# Ignore node_modules in backend and frontend
+/back/node_modules/
+/front/node_modules/
